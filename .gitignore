@@ -1,0 +1,85 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+
+# Node.js
+node_modules/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets/
+
+# Local AI models
+models/
+*.gguf
+*.safetensors
+*.onnx
+*.pt
+
+# Private resources — NEVER commit
+private/
+voice-samples/
+voice-models/
+voice-embeddings/
+
+# Audiovisual resources
+assets/
+resources/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.flac
+
+# Generated content
+output/
+outputs/
+out/
+renders/
+executions/
+versions/
+
+# Temporary files and caches
+tmp/
+temp/
+cache/
+.cache/
+frames/
+*.tmp
+
+# Runtime logs
+logs/
+*.log
+
+# Local configuration
+config.local.json
+config.local.yaml
